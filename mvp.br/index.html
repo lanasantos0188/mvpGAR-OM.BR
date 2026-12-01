@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Garçom para eventos · Diárias</title>
+<style>
+:root{--bg:#faf7f2;--surface:#fff;--text:#1f1b16;--muted:#6b6258;--accent:#8c2f39;--accent-text:#fff;--border:#e6dfd4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130f;--surface:#221d18;--text:#f3ede4;--muted:#a89d90;--accent:#d9626d;--accent-text:#1a0d0f;--border:#37302a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17130f;--surface:#221d18;--text:#f3ede4;--muted:#a89d90;--accent:#d9626d;--accent-text:#1a0d0f;--border:#37302a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.hero{padding:56px 0 32px;text-align:center}
+.eyebrow{font:600 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:14px 0 12px}
+.lead{color:var(--muted);max-width:560px;margin:0 auto 24px;font-size:18px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);padding:13px 22px;border-radius:999px;text-decoration:none;font:600 16px/1 system-ui,sans-serif;border:0;cursor:pointer}
+h2{font-size:26px;margin:40px 0 6px}
+.sub{color:var(--muted);margin:0 0 18px;font-family:system-ui,sans-serif;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.tag{font:600 12px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card h3{margin:0;font-size:20px}
+.price{font-size:36px;font-weight:700;color:var(--accent)}
+.price small{font:400 14px system-ui,sans-serif;color:var(--muted)}
+.card ul{margin:0 0 8px;padding-left:18px;color:var(--muted);font:15px/1.6 system-ui,sans-serif}
+.card .btn{margin-top:auto;text-align:center}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;font-family:system-ui,sans-serif;font-size:15px}
+.steps div{border-left:3px solid var(--accent);padding-left:12px}
+footer{margin:48px 0 32px;text-align:center;color:var(--muted);font:14px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">Serviço de garçom</div>
+  <h1>Atendimento profissional para o seu evento</h1>
+  <p class="lead">Aniversários, casamentos, confraternizações e jantares. Escolha a diária que melhor combina com o seu evento.</p>
+  <a class="btn" href="#diarias">Ver diárias</a>
+</header>
+
+<section id="diarias">
+  <h2>Diária de 6 horas</h2>
+  <p class="sub">Ideal para eventos menores e festas de tarde ou de noite.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">6 horas</span>
+      <h3>Sem transporte</h3>
+      <div class="price">R$ 80 <small>/ diária</small></div>
+      <ul><li>6 horas de serviço</li><li>Transporte por conta do contratante</li></ul>
+      <button class="btn" data-plano="Diária de 6h, sem transporte (R$ 80)">Contratar</button>
+    </article>
+    <article class="card">
+      <span class="tag">6 horas</span>
+      <h3>Com transporte</h3>
+      <div class="price">R$ 90 <small>/ diária</small></div>
+      <ul><li>6 horas de serviço</li><li>Transporte incluso</li></ul>
+      <button class="btn" data-plano="Diária de 6h, com transporte (R$ 90)">Contratar</button>
+    </article>
+  </div>
+
+  <h2>Diária de 8 horas</h2>
+  <p class="sub">Para eventos longos, com mais tempo de montagem e atendimento.</p>
+  <div class="grid">
+    <article class="card">
+      <span class="tag">8 horas</span>
+      <h3>Sem transporte e alimentação</h3>
+      <div class="price">R$ 150 <small>/ diária</small></div>
+      <ul><li>8 horas de serviço</li><li>Transporte e alimentação por conta do contratante</li></ul>
+      <button class="btn" data-plano="Diária de 8h, sem transporte e alimentação (R$ 150)">Contratar</button>
+    </article>
+    <article class="card">
+      <span class="tag">8 horas</span>
+      <h3>Com transporte e alimentação</h3>
+      <div class="price">R$ 170 <small>/ diária</small></div>
+      <ul><li>8 horas de serviço</li><li>Transporte e alimentação inclusos</li></ul>
+      <button class="btn" data-plano="Diária de 8h, com transporte e alimentação (R$ 170)">Contratar</button>
+    </article>
+  </div>
+</section>
+
+<section>
+  <h2>Como funciona</h2>
+  <div class="steps">
+    <div><strong>1. Escolha a diária</strong><br>Veja qual plano combina com o seu evento.</div>
+    <div><strong>2. Chame no WhatsApp</strong><br>Informe data, horário e local.</div>
+    <div><strong>3. Confirme</strong><br>Combinamos os detalhes e pronto.</div>
+  </div>
+</section>
+
+<footer>Atendimento pelo WhatsApp · Valores por diária</footer>
+</div>
+<script>
+// Troque pelo número real, com DDI e DDD (ex.: 5579999999999)
+var WHATSAPP = "79999886655";
+document.querySelectorAll("button[data-plano]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var msg = "Olá! Tenho interesse na " + b.getAttribute("data-plano") + ". Podemos conversar sobre a data do evento?";
+    window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank");
+  });
+});
+</script>
+</body>
+</html>
